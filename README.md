@@ -1,6 +1,6 @@
 # Vite & Gourmand
 
-[1-2 phrases : ce qu'est l'application et pour qui]
+Application web permettant au traiteur bordelais Vite & Gourmand de présenter ses menus et de recevoir des commandes en ligne.
 
 Projet réalisé dans le cadre de l'ECF du titre professionnel Développeur Web et Web Mobile.
 
@@ -25,7 +25,9 @@ Projet réalisé dans le cadre de l'ECF du titre professionnel Développeur Web 
 ### Étapes
 
 1. Cloner le dépôt
-   git clone https://github.com/PandiiiiPanda/Vite-et-Gourmand.git
+
+   ```git clone https://github.com/PandiiiiPanda/Vite-et-Gourmand.git```
+   
 2. [à compléter au fil du projet]
 
 ## Organisation git
