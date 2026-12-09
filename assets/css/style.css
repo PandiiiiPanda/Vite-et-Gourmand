@@ -51,6 +51,7 @@ main {
 }
 
 
+
 .nav-link {
     color: var(--color-cream);
 }
@@ -66,6 +67,10 @@ main {
     left: 50%;
     transform: translateX(-50%);
   }
+  .container-footer {
+    display: flex;
+    justify-content: space-between;
+}
 }
 
 h1 { font-size: var(--fs-h1); }
