@@ -11,9 +11,9 @@ Projet réalisé dans le cadre de l'ECF du titre professionnel Développeur Web 
 
 ## Technologies
 
-- Front : HTML5, CSS3, JavaScript
-- Back : [à définir]
-- Bases de données : [relationnelle] / [NoSQL]
+- Front : HTML5, CSS3, JavaScript, [Bootstrap 5.3](https://getbootstrap.com/docs/5.3/) (via CDN)
+- Back (prévu) : Node.js, Express, TypeScript (API REST, authentification JWT)
+- Bases de données (prévues) : MySQL (relationnelle, requêtes SQL) / MongoDB (NoSQL, statistiques admin)
 
 ## Conception
 
@@ -77,12 +77,42 @@ Autres choix liés à l'accessibilité : texte de 14 px minimum, conditions des 
 
 La charte complète est disponible au format PDF dans `docs/charte graphique/`.
 
+Bonnes pratiques appliquées à l'intégration :
+
+- un titre `<title>` unique par page et un seul H1 par page (caché visuellement sur l'accueil avec `visually-hidden`)
+- structure sémantique : `header`, `nav`, `main`, `section`, `figure`, `footer`
+- lien de la page active signalé avec `aria-current="page"`
+- carrousel sans défilement automatique (pas de contenu en mouvement à mettre en pause), contrôles et libellés en français
+- textes alternatifs (`alt`) sur les images, icônes décoratives masquées avec `aria-hidden`
+- tailles de police en `rem` (respectent le réglage de taille du navigateur)
+- états `:hover` et `:focus-visible` pour la navigation au clavier
+
+## Intégration (front)
+
+Avancement :
+
+| Élément | État |
+|---|---|
+| Header (navbar responsive avec menu burger) | Terminé |
+| Footer (toujours en bas de page) | Terminé (horaires jour par jour à ajouter) |
+| Accueil : bannière (carrousel) et « Qui sommes-nous ? » | Terminé |
+| Accueil : avis clients | En cours |
+| Menus, Détail, Contact, Connexion | À faire |
+
+Choix techniques :
+
+- **Mobile first** : les styles de base visent le mobile, une media query à 992 px (breakpoint `lg` de Bootstrap) adapte l'affichage desktop
+- **Variables CSS** (`:root`) pour les couleurs et tailles de la charte, redéfinies dans la media query desktop
+- **Images optimisées** : redimensionnées et compressées (moins de 400 Ko, 20 Ko pour les portraits) pour un chargement rapide
+- Header et footer copiés sur chaque page pour l'instant, ils deviendront des modèles partagés (partials) avec le back-end
+
 ## Installation en local
 
 ### Prérequis
 
-- VS Code
+- VS Code (avec l'extension Live Server)
 - Git
+- Une connexion internet (Bootstrap et les polices sont chargés par CDN)
 
 ### Étapes
 
@@ -92,11 +122,24 @@ La charte complète est disponible au format PDF dans `docs/charte graphique/`.
    git clone https://github.com/PandiiiiPanda/Vite-et-Gourmand.git
    ```
 
-2. [à compléter au fil du projet]
+2. Ouvrir le dossier dans VS Code, puis faire un clic droit sur `index.html` > **Open with Live Server**
+
+3. [à compléter avec le back-end]
 
 ## Organisation du dépôt
 
 ```
+index.html              accueil
+menus.html              liste des menus
+detail.html             détail d'un menu
+contact.html            contact
+connexion.html          connexion
+assets/
+├── css/style.css       styles personnalisés (charte, responsive)
+├── js/main.js          scripts
+└── pics/
+    ├── accueil/        images de l'accueil (carrousel, portraits)
+    └── menus/          images des menus
 docs/
 ├── charte graphique/   charte graphique (PDF)
 └── maquettes/
