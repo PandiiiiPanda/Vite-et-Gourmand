@@ -84,6 +84,8 @@ Bonnes pratiques appliquées à l'intégration :
 - lien de la page active signalé avec `aria-current="page"`
 - carrousel sans défilement automatique (pas de contenu en mouvement à mettre en pause), contrôles et libellés en français
 - textes alternatifs (`alt`) sur les images, icônes décoratives masquées avec `aria-hidden`
+- notes des avis : étoiles masquées avec `aria-hidden`, note lue en texte (« 4 étoiles sur 5 ») grâce à `visually-hidden`
+- hiérarchie des titres sans saut de niveau (H1, puis H2 par section, puis H3)
 - tailles de police en `rem` (respectent le réglage de taille du navigateur)
 - états `:hover` et `:focus-visible` pour la navigation au clavier
 
@@ -95,8 +97,7 @@ Avancement :
 |---|---|
 | Header (navbar responsive avec menu burger) | Terminé |
 | Footer (toujours en bas de page) | Terminé (horaires jour par jour à ajouter) |
-| Accueil : bannière (carrousel) et « Qui sommes-nous ? » | Terminé |
-| Accueil : avis clients | En cours |
+| Accueil : bannière (carrousel), « Qui sommes-nous ? » et avis clients | Terminé |
 | Menus, Détail, Contact, Connexion | À faire |
 
 Choix techniques :
