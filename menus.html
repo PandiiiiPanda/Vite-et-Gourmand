@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Menus - Vite & Gourmand</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css" rel="stylesheet">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
@@ -34,6 +35,54 @@
 
     <main class="main-nav">
         <h1 class="menu-title"> Nos Menus</h1>
+        <div class="container">
+                <button class="filters-toggler d-lg-none" type="button" data-bs-toggle="collapse" data-bs-target="#filters" aria-controls="filters" aria-expanded="false" aria-label="Afficher les filtres">
+                    <span class="bi bi-sliders" aria-hidden="true"></span>
+                </button>            
+            <div id="filters" class="d-lg-block collapse"> 
+                <form class="row mb-4">
+                    <div class="col-lg-auto">
+                        <label for="theme-forms" class="form-label">Thème</label>
+                        <select id="theme-forms" class="form-select">
+                        <option selected value="All">Tous les thèmes</option>
+                        <option value="Noel">Noël</option>
+                        <option value="Classique">Classique</option>
+                        <option value="Evènement">Evènement</option>
+                    </select>
+                    </div>
+                    <div class="col-lg-auto">
+                        <label for="regime-forms" class="form-label">Régime</label>
+                        <select id="regime-forms" class="form-select">
+                        <option selected value="All">Tous les régimes</option>
+                        <option value="Veggie">Végétarien</option>
+                        <option value="Vegan">Végan</option>
+                        <option value="Omni">Classique</option>
+                    </select>
+                    </div>
+                    <div class="col-lg-auto">
+                        <label for="people-forms" class="form-label">Personnes</label>
+                        <select id="people-forms" class="form-select">
+                        <option value="1">1 pers et +</option>
+                        <option value="2">2 pers et +</option>
+                        <option value="3">3 pers et +</option>
+                        <option value="4">4 pers et +</option>
+                        <option value="5">5 pers et +</option>
+                    </select>
+                    </div>
+                    <div class="col-lg-auto">
+                        <label for="price-forms" class="form-label">Prix Max</label>
+                        <select id="price-forms" class="form-select">
+                        <option selected value="All">Tous les Prix</option>
+                        <option value="16">16 €</option>
+                        <option value="17">17 €</option>
+                        <option value="18">18 €</option>
+                        <option value="19">19 €</option>
+                        <option value="20">20 €</option>
+                    </select>
+                    </div>
+                </form>
+            </div>
+        </div>
         <div class="container ">
             <div id="menu-container" class="row row-cols-1 row-cols-md-3 g-4">
 

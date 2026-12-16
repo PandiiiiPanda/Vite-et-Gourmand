@@ -7,8 +7,8 @@ const menuBloc = [
         alt: "Image du menu 1",
         price: 15.99,
         nbPersonnesMin: 1,
-        theme: "Thème du menu 1",
-        regime: "Régime du menu 1",
+        theme: "Noel",
+        regime: "Veggie",
 
     },
     {
@@ -19,8 +19,8 @@ const menuBloc = [
         alt: "Image du menu 2",
         price: 16.99,
         nbPersonnesMin: 2,
-        theme: "Thème du menu 2",
-        regime: "Régime du menu 2"
+        theme: "Classique",
+        regime: "Veggie"
     },
     {
         id: 3,
@@ -30,8 +30,8 @@ const menuBloc = [
         alt: "Image du menu 3",
         price: 17.99,
         nbPersonnesMin: 3,
-        theme: "Thème du menu 3",
-        regime: "Régime du menu 3"
+        theme: "Evènement",
+        regime: "Vegan"
     },
     {
         id: 4,
@@ -41,8 +41,8 @@ const menuBloc = [
         alt: "Image du menu 4",
         price: 18.99,
         nbPersonnesMin: 4,
-        theme: "Thème du menu 4",
-        regime: "Régime du menu 4"
+        theme: "Classique",
+        regime: "Omni"
     },
     {
         id: 5,
@@ -52,8 +52,8 @@ const menuBloc = [
         alt: "Image du menu 5",
         price: 19.99,
         nbPersonnesMin: 5,
-        theme: "Thème du menu 5",
-        regime: "Régime du menu 5"
+        theme: "Evènement",
+        regime: "Vegan"
     },
     {
         id: 6,
@@ -63,8 +63,8 @@ const menuBloc = [
         alt: "Image du menu 6",
         price: 20.99,
         nbPersonnesMin: 6,
-        theme: "Thème du menu 6",
-        regime: "Régime du menu 6"
+        theme: "Noel",
+        regime: "Omni"
     },
 ]
 
