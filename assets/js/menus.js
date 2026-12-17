@@ -71,6 +71,7 @@ const menuBloc = [
 // tableau pour stocker les menus //
 
 const container = document.getElementById("menu-container");
+const theme = document.getElementById("theme-forms");
 
 function afficherMenus(menu) {
     menu.forEach(function (menuBloc) {
@@ -93,4 +94,12 @@ function afficherMenus(menu) {
 }
 // Logique pour afficher les menus selon le titre
 afficherMenus(menuBloc);
+
+theme.addEventListener("change", function () {
+    const themeSelect = menuBloc.filter(function (menu){
+        return menu.theme === theme.value;
+    });
+    container.innerHTML = "";
+    afficherMenus(themeSelect);
+    });
 
