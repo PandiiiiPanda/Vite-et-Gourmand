@@ -119,6 +119,9 @@ main {
     color: var(--color-cream);
 }
 
+#menu-container {
+    margin-bottom: 1rem;
+}
 
 
 .menu-title {
