@@ -72,6 +72,9 @@ const menuBloc = [
 
 const container = document.getElementById("menu-container");
 const theme = document.getElementById("theme-forms");
+const regime = document.getElementById("regime-forms");
+const nbPers = document.getElementById("people-forms");
+const price = document.getElementById("price-forms");
 
 function afficherMenus(menu) {
     menu.forEach(function (menuBloc) {
@@ -92,14 +95,18 @@ function afficherMenus(menu) {
     container.innerHTML += menuTitle;
     });   
 }
-// Logique pour afficher les menus selon le titre
-afficherMenus(menuBloc);
 
-theme.addEventListener("change", function () {
+afficherMenus(menuBloc);
+// Logique pour afficher les menus selon le titre
+
+ function filtrerMenus () {
     const themeSelect = menuBloc.filter(function (menu){
-        return menu.theme === theme.value;
+        return (menu.theme === theme.value || theme.value === "All") && (menu.regime === regime.value || regime.value === "All") && (menu.price <= Number(price.value) || price.value === "All") && (menu.nbPersonnesMin >= Number(nbPers.value));
     });
     container.innerHTML = "";
     afficherMenus(themeSelect);
-    });
-
+    }
+theme.addEventListener("change", filtrerMenus);
+regime.addEventListener("change", filtrerMenus);
+price.addEventListener("change", filtrerMenus);
+nbPers.addEventListener("change", filtrerMenus);
