@@ -75,6 +75,8 @@ const theme = document.getElementById("theme-forms");
 const regime = document.getElementById("regime-forms");
 const nbPers = document.getElementById("people-forms");
 const price = document.getElementById("price-forms");
+const msgVide = document.getElementById("message-vide");
+const resetFilters = document.getElementById("reset-filtres");
 
 function afficherMenus(menu) {
     menu.forEach(function (menuBloc) {
@@ -105,8 +107,21 @@ afficherMenus(menuBloc);
     });
     container.innerHTML = "";
     afficherMenus(themeSelect);
+    if (themeSelect.length === 0) {
+        msgVide.textContent = "Aucun menu disponible";
+    } else {
+        msgVide.textContent = "";
     }
+
+    }  
 theme.addEventListener("change", filtrerMenus);
 regime.addEventListener("change", filtrerMenus);
 price.addEventListener("change", filtrerMenus);
 nbPers.addEventListener("change", filtrerMenus);
+resetFilters.addEventListener("click", function () {
+    theme.value = "All";
+    regime.value = "All";
+    price.value = "All";
+    nbPers.value = "1";
+    filtrerMenus();
+})

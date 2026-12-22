@@ -80,14 +80,22 @@
                         <option value="20">20 €</option>
                     </select>
                     </div>
+                <div class="col-lg-auto">
+                    <label for="fork-price" class="form-label">Fourchette de prix</label>
+                    <input type="range" class="form-range" id="fork-price" min="15" max="50" step="1">
+                </div>
+                <div class="col-lg-auto">
+        
+                    <button type="button" id="reset-filtres" aria-label="réinitialiser les filtres"><span class="bi bi-arrow-clockwise" aria-hidden="true"></span></button></div>
                 </form>
             </div>
         </div>
         <div class="container ">
             <div id="menu-container" class="row row-cols-1 row-cols-md-3 g-4">
-
             </div>
         </div>
+        <div id="message-vide" aria-live="polite"></div>
+
 
     </main>
 

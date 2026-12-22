@@ -103,7 +103,7 @@ main {
 
 }
 
-.filters-toggler {
+#reset-filtres, .filters-toggler {
     background-color: transparent;
     color: var(--color-olive);
     border-radius: 100%;
@@ -114,7 +114,7 @@ main {
     font-size: var(--fs-h2);
 }
 
-.filters-toggler:hover, .filters-toggler:focus-visible {
+#reset-filtres, .filters-toggler:hover, .filters-toggler:focus-visible {
     background-color: var(--color-olive);
     color: var(--color-cream);
 }
