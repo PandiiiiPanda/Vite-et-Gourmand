@@ -81,12 +81,21 @@
                     </select>
                     </div>
                 <div class="col-lg-auto">
-                    <label for="fork-price" class="form-label">Fourchette de prix</label>
-                    <input type="range" class="form-range" id="fork-price" min="15" max="50" step="1">
+                <fieldset>
+                    <legend class="form-label">Fourchette de prix </legend>
+                    <div class="double-range">
+                        <label for="fork-min" class="visually-hidden form-label">Prix   min :</label>
+                        <input type="range" class="form-range"  id="fork-min" value="15" min="15" max="50" step="1">
+                        <label for="fork-max" class="visually-hidden form-label">Prix max :</label>
+                        <input type="range" class="form-range" id="fork-max" value="50" min="15" max="50" step="1">                   
+                    </div>
+                    <span id="min-value">15</span>€
+                    <span id="max-value">50</span>€
+                </fieldset> 
                 </div>
-                <div class="col-lg-auto">
-        
-                    <button type="button" id="reset-filtres" aria-label="réinitialiser les filtres"><span class="bi bi-arrow-clockwise" aria-hidden="true"></span></button></div>
+                <div class="col-lg-auto">        
+                    <button type="button" id="reset-filtres" aria-label="réinitialiser les filtres"><span class="bi bi-arrow-clockwise" aria-hidden="true"></span></button>
+                </div>
                 </form>
             </div>
         </div>

@@ -130,6 +130,54 @@ main {
     font-size: var(--fs-h1);
     color: var(--color-text);
 }
+
+.double-range {
+    position:relative;
+    height: 2rem;
+    width: 12rem;
+    color: var(--color-text);
+}
+
+.double-range input {
+    position: absolute;
+    width: 100%;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+}
+
+.double-range input::-webkit-slider-thumb {
+    pointer-events: auto;
+    background-color: var(--color-olive);
+}
+.double-range input::-webkit-slider-runnable-track{
+    background-color: transparent;
+}
+
+.double-range input::-moz-range-track{
+    background-color: transparent;
+}
+
+.double-range input::-moz-range-thumb {
+    pointer-events: auto;
+    background-color: var(--color-olive);
+}
+
+#fork-min::-webkit-slider-runnable-track {
+    background-color: var(--color-gold);
+}
+
+#fork-min::-moz-range-track {
+    background-color: var(--color-gold);
+}
+
+.double-range input:focus::-webkit-slider-thumb {
+    box-shadow: var(--color-gold) 0 0 0 0.25rem;
+}
+
+.double-range input:focus::-moz-range-thumb {
+    box-shadow: var(--color-gold) 0 0 0 0.25rem;
+}
 @media (min-width: 992px) {
   :root {
     --fs-h1: 1.625rem;  /* 26px */

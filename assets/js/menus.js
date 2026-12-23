@@ -77,6 +77,10 @@ const nbPers = document.getElementById("people-forms");
 const price = document.getElementById("price-forms");
 const msgVide = document.getElementById("message-vide");
 const resetFilters = document.getElementById("reset-filtres");
+const vMin = document.getElementById("min-value");
+const vMax = document.getElementById("max-value");
+const fMin = document.getElementById("fork-min");
+const fMax = document.getElementById("fork-max");
 
 function afficherMenus(menu) {
     menu.forEach(function (menuBloc) {
@@ -103,7 +107,7 @@ afficherMenus(menuBloc);
 
  function filtrerMenus () {
     const themeSelect = menuBloc.filter(function (menu){
-        return (menu.theme === theme.value || theme.value === "All") && (menu.regime === regime.value || regime.value === "All") && (menu.price <= Number(price.value) || price.value === "All") && (menu.nbPersonnesMin >= Number(nbPers.value));
+        return (menu.theme === theme.value || theme.value === "All") && (menu.regime === regime.value || regime.value === "All") && (menu.price <= Number(price.value) || price.value === "All") && (menu.nbPersonnesMin >= Number(nbPers.value)) && (menu.price <= Number(fMax.value) && menu.price >= Number(fMin.value));
     });
     container.innerHTML = "";
     afficherMenus(themeSelect);
@@ -123,5 +127,23 @@ resetFilters.addEventListener("click", function () {
     regime.value = "All";
     price.value = "All";
     nbPers.value = "1";
+    fMin.value = "15";
+    fMax.value = "50";
+    vMin.textContent = "15";
+    vMax.textContent = "50";
     filtrerMenus();
-})
+});
+fMin.addEventListener("input", function() {
+    if (Number(fMin.value) > Number(fMax.value)) {
+    fMin.value = fMax.value
+    };
+    vMin.textContent = fMin.value;
+    filtrerMenus();
+});
+fMax.addEventListener("input", function() {
+    if (Number(fMin.value) > Number(fMax.value)) {
+    fMax.value = fMin.value
+    };
+    vMax.textContent = fMax.value;
+    filtrerMenus();
+});
