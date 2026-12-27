@@ -4,6 +4,7 @@
   --color-cream: #FAF6EC;
   --color-text: #2B2B24;
   --color-alert: #A0452A;
+  --color-alert-light: #F7EAE5;
   --fs-h1: 1.5rem;     /* 24px */
   --fs-h2: 1.25rem;    /* 20px */
   --fs-h3: 1.125rem;   /* 18px */
@@ -177,6 +178,24 @@ main {
 
 .double-range input:focus::-moz-range-thumb {
     box-shadow: var(--color-gold) 0 0 0 0.25rem;
+}
+
+.bloc-detail{
+    background-color: white;
+    
+
+}
+
+.theme  {
+    background-color: var(--color-gold) ;
+    color: var(--color-text);
+}
+.condition {
+    border: dashed var(--color-alert) 3px;
+    border-radius: 0.5rem;
+    padding: 1rem;
+    background-color: var(--color-alert-light);
+    margin-bottom: 2%;
 }
 @media (min-width: 992px) {
   :root {
