@@ -35,36 +35,36 @@
 
     <main class="main-nav">
         <div class="container my-4">
-            <div class="card p-4 bloc-detail">
+            <p role="alert" id="detail-error"></p>
+            <div id="detail-card" class="card p-4 bloc-detail">
 
             <!-- Haut : galerie + infos -->
                 <div class="row g-4">
                     <div class="col-lg-7">
-                        <span class="badge rounded-pill theme mb-1">Noël</span>
-                        <span class="badge rounded-pill theme mb-1">Classique</span>
-                        <img src="assets/pics/menus/menu1.jpg" alt="image du menu 1" class="d-block w-100 rounded">
+                        <span id="theme" class="badge rounded-pill theme mb-1"></span>
+                        <span id="regime" class="badge rounded-pill theme mb-1"></span>
+                        <img id="menu-img-1" src="" alt="" class="d-block w-100 rounded">
                         <div class="row g-2 mt-1">
                             <div class="col-4">
-                                <img src="assets/pics/menus/menu2.jpg" alt="image du menu 2" class="w-100 rounded">
+                                <img id="menu-img-2" src="" alt="" class="w-100 rounded">
                             </div>
                             <div class="col-4">
-                                <img src="assets/pics/menus/menu3.jpg" alt="image du menu 3" class="w-100 rounded">
+                                <img id="menu-img-3" src="" alt="" class="w-100 rounded">
                             </div>
                             <div class="col-4">
-                                <img src="assets/pics/menus/menu4.jpg" alt="image du menu 4" class="w-100 rounded">
+                                <img id="menu-img-4" src="" alt="" class="w-100 rounded">
                             </div>
                         </div>
                     </div>
                     <div class="col-lg-5">
-                        <h1 id="detail-title">Menu 1</h1>
-                        <h2>Description</h2>
-                        <p id="detail-desc">Un menu de fête généreux pour réunir vos proches autour d'une table raffinée. 
-                        Produits frais et locaux, cuisinés par Julie et José dans la pure         tradition bordelaise.</p>
-                        <h2>Infos clés</h2>
+                        <h1 id="detail-title"></h1>
+                        <h2></h2>
+                        <p id="detail-desc"></p>
+                        <h2></h2>
                         <ul>
-                            <li>à partir de 8 personnes</li>
-                            <li>30 € par personne</li>
-                            <li>Plus que 5 commandes disponibles</li>
+                            <li id="pers-min"></li>
+                            <li id="prix-min"></li>
+                            <li id="stock">Plus que 5 commandes restantes</li>
                         </ul>
                         <div class="condition">
                             <h2><span class="bi bi-exclamation-triangle" aria-hidden="true"></span> Conditions du menu</h2>
@@ -75,7 +75,7 @@
                                 <li>Le matériel de service prêté doit être restitué sous 10 jours ouvrés (voir CGV)</li>
                             </ul>
                         </div>
-                            <a href="contact.html" class="btn">Commander</a>
+                            <a href="contact.html" class="btn"></a>
                     </div>
                 </div>
 

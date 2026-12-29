@@ -16,7 +16,7 @@ function afficherMenus(menu) {
     const menuTitle =
        `<div class="col">
             <div class="card h-100">
-                <img src="${menuBloc.image}" class="card-img-top" alt="${menuBloc.alt}">
+                <img src="${menuBloc.images[0].src}" class="card-img-top" alt="${menuBloc.images[0].alt}">
                     <div class="card-body">
                         <h2 class="card-title">${menuBloc.title}</h2>
                         <p class="card-text">${menuBloc.description}</p>
