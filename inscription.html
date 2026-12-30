@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription - Vite & Gourmand</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-olive" aria-label="Navigation principale">
+            <div class="container">
+                <a class="navbar-logo" href="index.html">Vite & Gourmand</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav nav-centre">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+                        <li class="nav-item"><a class="nav-link" href="menus.html">Menus</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="connexion.html">Connexion</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-nav form-main">
+        <div class="container">
+            <div class=" row justify-content-center align-items-center">
+                <div class="col-lg-6 col-md-6">
+                    <h1>Inscription</h1>
+                    <form>
+                        <div class="row">
+                        <div class="mb-3 col-md-6">
+                            <label for="signInName">Nom</label>
+                            <input name="lastname" type="text" class="form-control" id="signInName" autocomplete="family-name" required>
+                        </div>
+                        <div class="mb-3 col-md-6">
+                            <label for="signInSurname">Prénom</label>
+                            <input name="firstname" type="text" class="form-control" id="signInSurname" autocomplete="given-name" required>
+                        </div>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signInPhone">Téléphone</label>
+                            <input name="phone" type="tel" class="form-control" id="signInPhone" autocomplete="tel" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signInAdr">Adresse postale</label>
+                            <input name="address" type="text" class="form-control" id="signInAdr" autocomplete="street-address" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signInMail">Email</label>
+                            <input name="mail" type="email" class="form-control" id="signInMail" placeholder="nom@exemple.fr" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="signInPswd">Mot de passe</label>
+                            <input name="pswd" type="password" class="form-control" id="signInPswd" autocomplete="new-password" required>
+                        </div>                        
+                        <div class="mb-3">
+                            <button type="submit" class="btn">Créer mon compte</button>
+                            <p class="form-text">Déjà un compte ? <a class="form-text" href="connexion.html">Connectez-vous</a></p>
+                        </div> 
+                        <p class="form-text">Vos données sont utilisées uniquement pour gérer votre compte et vos commandes. Elles ne sont jamais transmises à des tiers. Vous pouvez à tout moment y accéder, les modifier ou demander leur suppression depuis votre espace ou via la page Contact. <a href="mentions-legales.html" class="form-text">En savoir plus</a></p>                   
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+ 
+    <footer class="footer">
+        <div class="container container-footer">
+        <p>© 2026 Vite & Gourmand</p>
+        <p>Ouvert 7/7 de 6h à 13h</p>
+        <div class="footer-links">
+            <a href="mentions-legales.html">Mentions légales</a>
+            <a href="cgv.html">CGV</a>
+            <a href="contact.html">Contact</a>
+        </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

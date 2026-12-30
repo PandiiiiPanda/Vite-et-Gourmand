@@ -36,6 +36,10 @@ main {
     text-decoration: none;
 }
 
+.form-main {
+    display: flex;
+    align-items: center; 
+}
 
 
 .footer-links a {

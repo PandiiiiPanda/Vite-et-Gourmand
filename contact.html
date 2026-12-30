@@ -32,7 +32,34 @@
         </nav>
     </header>
 
-    <main class="main-nav">
+    <main class="main-nav form-main">
+        <div class="container">
+            <div class=" row justify-content-center">
+                <div class="col-lg-8">
+                    <h1>Nous contacter</h1>
+                    <p>Veuillez exprimer vos besoins et nous nous occupons du reste !</p>
+                    <form>
+                        <div class="mb-3">
+                            <label for="formControlMail">Votre email :</label>
+                            <input name="mail" type="email" class="form-control" id="formControlMail" placeholder="nom@exemple.fr" autocomplete="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="formControlTitle">Titre :</label>
+                            <input name="titre" type="text" class="form-control" id="formControlTitle" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="formControlDesc">Description de vos besoins :</label>
+                            <textarea name="description" class="form-control" id="formControlDesc" required rows="5"></textarea>
+                        </div>
+                        <div class="mb-3">
+                            <button type="submit" class="btn">Envoyer</button>
+                        </div>
+                        <p class="form-text">Votre adresse email est utilisée uniquement pour répondre à votre demande.</p>
+                    
+                    </form>
+                </div>
+            </div>
+        </div>
 
     </main>
 
