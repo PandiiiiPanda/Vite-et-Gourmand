@@ -41,6 +41,9 @@ main {
     align-items: center; 
 }
 
+.hours-footer {
+    font-size: var(--fs-h3);
+}
 
 .footer-links a {
     color: var(--color-cream);

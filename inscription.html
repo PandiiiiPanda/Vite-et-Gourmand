@@ -62,7 +62,8 @@
                         </div>
                         <div class="mb-3">
                             <label for="signInPswd">Mot de passe</label>
-                            <input name="pswd" type="password" class="form-control" id="signInPswd" autocomplete="new-password" required>
+                            <input name="pswd" type="password" class="form-control" id="signInPswd" autocomplete="new-password" aria-describedby="pswdHelp" required pattern="(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[^A-Za-z0-9]).{10,}">
+                            <p id="pswdHelp" class="form-text">10 caractères minimum, dont une majuscule, une minuscule, un chiffre et un caractère spécial</p>
                         </div>                        
                         <div class="mb-3">
                             <button type="submit" class="btn">Créer mon compte</button>
@@ -78,7 +79,13 @@
     <footer class="footer">
         <div class="container container-footer">
         <p>© 2026 Vite & Gourmand</p>
-        <p>Ouvert 7/7 de 6h à 13h</p>
+        <div>
+            <h2 class="hours-footer">Nos horaires</h2>
+            <dl>
+                <dt>Du lundi au Dimanche</dt>
+                <dd>6h-13h</dd>
+            </dl>
+        </div>
         <div class="footer-links">
             <a href="mentions-legales.html">Mentions légales</a>
             <a href="cgv.html">CGV</a>
